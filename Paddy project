@@ -1,0 +1,19 @@
+# 🌾 CropShield - Paddy Disease Detection
+
+AI-based system to detect paddy leaf diseases using deep learning.
+
+## Features
+- Disease Detection (CNN - MobileNetV2)
+- Voice Alerts (Tamil & English)
+- Treatment Suggestions
+- Dosage Calculator
+- Reminder System
+
+## Tech Stack
+- Python
+- TensorFlow
+- Streamlit
+- OpenCV
+
+## Run
+streamlit run app.py
